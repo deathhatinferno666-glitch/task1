@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>InAmigos Foundation | Be the Change</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body { font-family: 'Segoe UI', Arial, sans-serif; line-height: 1.6; color: #333; background: #f9f9f9; }
+    
+    header {
+      background: linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.7)), url('https://source.unsplash.com/random/1600x900/?charity') center/cover;
+      color: white;
+      text-align: center;
+      padding: 100px 20px;
+    }
+    .logo { font-size: 2.5rem; margin-bottom: 10px; }
+    .tagline { font-size: 1.4rem; margin-bottom: 20px; }
+
+    nav {
+      background: #2c7a7b;
+      padding: 15px;
+      position: sticky;
+      top: 0;
+      z-index: 100;
+    }
+    nav a {
+      color: white;
+      margin: 0 15px;
+      text-decoration: none;
+      font-weight: bold;
+    }
+
+    section { padding: 60px 20px; max-width: 1200px; margin: 0 auto; }
+    .intro { background: white; }
+    .projects { background: #f0f9f9; }
+    .impact { background: white; }
+    .cta { background: #2c7a7b; color: white; text-align: center; }
+
+    h1, h2 { color: #2c7a7b; }
+    .project-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 25px;
+      margin-top: 30px;
+    }
+    .card {
+      background: white;
+      border-radius: 10px;
+      padding: 20px;
+      box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+      transition: transform 0.3s;
+    }
+    .card:hover { transform: translateY(-10px); }
+
+    .cta-button {
+      display: inline-block;
+      background: #ff6b6b;
+      color: white;
+      padding: 15px 40px;
+      font-size: 1.2rem;
+      border-radius: 50px;
+      text-decoration: none;
+      margin-top: 20px;
+      transition: 0.3s;
+    }
+    .cta-button:hover { background: #ff5252; transform: scale(1.05); }
+
+    footer {
+      background: #1a535c;
+      color: white;
+      text-align: center;
+      padding: 30px;
+    }
+
+    img {
+      max-width: 100%;
+      border-radius: 10px;
+      margin: 15px 0;
+    }
+  </style>
+</head>
+<body>
+
+  <nav>
+    <a href="#home">Home</a>
+    <a href="#about">About Us</a>
+    <a href="#projects">Our Projects</a>
+    <a href="#impact">Impact</a>
+    <a href="#join">Join Us</a>
+  </nav>
+
+  <header id="home">
+    <h1 class="logo">InAmigos Foundation</h1>
+    <p class="tagline">Together We Rise • Be the Change</p>
+    <p>#InAmigos #ServeWithPurpose</p>
+  </header>
+
+  <section id="about" class="intro">
+    <h2 style="text-align:center; margin-bottom:30px;">Introduction</h2>
+    <p style="font-size:1.1rem; max-width:800px; margin:0 auto; text-align:center;">
+      InAmigos Foundation was founded on 23rd September 2020 by Mr. Govind Shukla. 
+      We are a Section 8 non-profit organization working towards creating a more compassionate and empowered society. 
+      With certifications like 80G, 12A, and ISO 9001:2015, we ensure transparency and maximum impact.
+    </p>
+  </section>
+
+  <section id="projects" class="projects">
+    <h2 style="text-align:center; margin-bottom:40px;">Our Ongoing Projects</h2>
+    <div class="project-grid">
+      <div class="card">
+        <h3>Project Seva</h3>
+        <p>Providing food and clothing to the underprivileged. Over 50,000+ meals and clothes distributed.</p>
+      </div>
+      <div class="card">
+        <h3>Project Bachpanshala</h3>
+        <p>Quality education and digital literacy for underprivileged children.</p>
+      </div>
+      <div class="card">
+        <h3>Project Jeev</h3>
+        <p>Animal welfare — rescue, protection, and daily feeding of stray animals.</p>
+      </div>
+      <div class="card">
+        <h3>Project Udaan</h3>
+        <p>Women empowerment through skill development and financial independence.</p>
+      </div>
+      <div class="card">
+        <h3>Project Prakriti</h3>
+        <p>Environmental conservation — planted 20,000+ saplings.</p>
+      </div>
+      <div class="card">
+        <h3>Project Vikas</h3>
+        <p>Skill development programs for better employability.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="impact" class="impact">
+    <h2 style="text-align:center; margin-bottom:30px;">Our Social Impact</h2>
+    <p style="text-align:center; font-size:1.2rem;">
+      <strong>50,000+</strong> Beneficiaries • <strong>200+</strong> Volunteers • <strong>6</strong> States<br><br>
+      We are creating real change in education, hunger relief, women empowerment, animal welfare, and environment protection.
+    </p>
+    <!-- Add real images here later -->
+    <img src="https://source.unsplash.com/random/800x400/?children" alt="Education">
+    <img src="https://source.unsplash.com/random/800x400/?food" alt="Food Distribution">
+  </section>
+
+  <section id="join" class="cta">
+    <h2>Be Part of the Change</h2>
+    <p style="font-size:1.3rem; margin:20px 0;">Every small step creates a big impact.</p>
+    <a href="#" class="cta-button">Volunteer Now</a>
+    <a href="#" class="cta-button" style="background:#4ecdc4; margin-left:20px;">Donate</a>
+    <a href="#" class="cta-button" style="background:#ffd93d; margin-left:20px; color:#333;">Join as Intern</a>
+  </section>
+
+  <footer>
+    <p>&copy; 2026 InAmigos Foundation | Made with ❤️ by [Your Name]</p>
+    <p>Follow us: #InAmigos</p>
+  </footer>
+
+</body>
+</html>
